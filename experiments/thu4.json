@@ -1,0 +1,15 @@
+{
+  "note": "Thêm mosaic xác suất 0.5 vào thu3 để kiểm tra ghép ảnh có cải thiện phát hiện vật nhỏ trên ảnh thật.",
+  "real": 1,
+  "synth": {
+    "count": 100
+  },
+  "augment": {
+    "fliplr": 0.5,
+    "mosaic": 0.5
+  },
+  "offline": {},
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10
+}
